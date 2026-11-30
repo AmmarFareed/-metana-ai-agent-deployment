@@ -22,7 +22,7 @@ Guidelines:
 """.strip()
 
 LLM_API_KEY = os.getenv("LLM_API_KEY", "").strip()
-LLM_MODEL = os.getenv("LLM_MODEL", "gemini-2.5-flash").strip()
+LLM_MODEL = os.getenv("LLM_MODEL", "gemini-3.8-flash").strip()
 GEMINI_MAX_RETRIES = 4
 GEMINI_MAX_RETRY_WAIT = 45.0
 
