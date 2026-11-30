@@ -8,7 +8,7 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-AGENT_NAME = "Atlas"
+AGENT_NAME = "X"
 
 SYSTEM_INSTRUCTION = f"""
 You are {AGENT_NAME}, a sharp, reliable personal AI assistant on WhatsApp and the web.
